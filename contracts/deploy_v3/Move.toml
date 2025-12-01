@@ -1,0 +1,10 @@
+[package]
+name = "sui_hunt_v3"
+version = "0.27.0"
+
+[dependencies]
+Sui = { git = "https://github.com/MystenLabs/sui.git", tag = "v1.24.0" }
+move-stdlib = { git = "https://github.com/MystenLabs/sui.git", tag = "v1.24.0", module = "string" }
+
+[addresses]
+sui_hunt = "0x0"
